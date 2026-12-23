@@ -1,0 +1,4 @@
+variant,path,size_bytes
+model_float32.tflite,/Users/satwikgattu/Documents/assessments/basha_updated/models/tflite/model_float32.tflite,40216
+model_float16.tflite,/Users/satwikgattu/Documents/assessments/basha_updated/models/tflite/model_float16.tflite,21936
+model_int8.tflite,/Users/satwikgattu/Documents/assessments/basha_updated/models/tflite/model_int8.tflite,14504

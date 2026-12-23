@@ -1,0 +1,7 @@
+botnet_family,attack_category,rows
+bashlite,junk,28225
+bashlite,scan,26762
+bashlite,udp,95013
+mirai,ack,49640
+mirai,syn,53896
+mirai,udp_plain,46465

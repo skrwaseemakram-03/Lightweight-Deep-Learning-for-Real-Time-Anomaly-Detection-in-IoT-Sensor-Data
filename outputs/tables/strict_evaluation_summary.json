@@ -1,0 +1,16 @@
+{
+  "purpose": "Stricter realism checks for submission: unseen botnet-family and leave-one-attack-category-out testing.",
+  "interpretation": "Use these alongside the known-attack benchmark. Perfect known-attack scores should not be presented as real-world generalisation.",
+  "deduplicated_known_attack_best_f1": 0.9999832363837527,
+  "family_generalisation_best_f1": 0.999989999899999,
+  "leave_attack_out_mean_f1": 0.9835405108512549,
+  "leave_attack_out_min_f1": 0.8534683990310504,
+  "duplicate_audit": {
+    "total_rows": 262153,
+    "unique_feature_rows": 253962,
+    "duplicate_feature_rows": 8191,
+    "cross_split_duplicate_hashes": 2327,
+    "cross_split_duplicate_rows": 7966,
+    "cross_split_label_conflict_hashes": 0
+  }
+}

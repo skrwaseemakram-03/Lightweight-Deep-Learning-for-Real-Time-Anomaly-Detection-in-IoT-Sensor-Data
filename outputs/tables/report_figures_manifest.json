@@ -1,0 +1,47 @@
+[
+  {
+    "figure": "Figure 1",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_01_raw_source_counts.png",
+    "caption": "Raw row counts for every Provision PT-737E source file used to build the experiment dataset."
+  },
+  {
+    "figure": "Figure 2",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_02_sampled_class_distribution.png",
+    "caption": "Class balance after deterministic development sampling."
+  },
+  {
+    "figure": "Figure 3",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_03_split_distribution.png",
+    "caption": "Training, validation and test split composition after ordered per-source-file splitting."
+  },
+  {
+    "figure": "Figure 4",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_04_top_feature_distributions.png",
+    "caption": "Distributions of the three highest-ranked features, showing why the known-attack task is highly separable."
+  },
+  {
+    "figure": "Figure 5",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_05_correlation_heatmap.png",
+    "caption": "Correlation structure among the 20 highest-variance features in the sampled dataset."
+  },
+  {
+    "figure": "Figure 6",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_06_pca_projection.png",
+    "caption": "PCA projection for visual exploration only; it is not used as performance evidence."
+  },
+  {
+    "figure": "Figure 7",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_07_training_curves.png",
+    "caption": "Training curves for the compact neural models."
+  },
+  {
+    "figure": "Figure 8",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_08_known_attack_model_comparison.png",
+    "caption": "Known-attack model comparison using the standard ordered split."
+  },
+  {
+    "figure": "Figure 9",
+    "file": "D:\\Final Dessertation file\\Final_File\\outputs\\figures\\report_09_realism_and_tflite_tradeoff.png",
+    "caption": "Strict generalisation results beside the final TFLite compression trade-off."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "row": 0,
+    "model": "/Users/satwikgattu/Documents/assessments/basha_updated/models/tflite/model_float16.tflite",
+    "anomaly_probability": 0.9165931344032288,
+    "threshold": 0.7999999999999999,
+    "predicted_label": 1,
+    "inference_time_ms": 0.008116790559142828
+  },
+  {
+    "row": 1,
+    "model": "/Users/satwikgattu/Documents/assessments/basha_updated/models/tflite/model_float16.tflite",
+    "anomaly_probability": 1.0,
+    "threshold": 0.7999999999999999,
+    "predicted_label": 1,
+    "inference_time_ms": 0.008116790559142828
+  },
+  {
+    "row": 2,
+    "model": "/Users/satwikgattu/Documents/assessments/basha_updated/models/tflite/model_float16.tflite",
+    "anomaly_probability": 1.0,
+    "threshold": 0.7999999999999999,
+    "predicted_label": 1,
+    "inference_time_ms": 0.008116790559142828
+  },
+  {
+    "row": 3,
+    "model": "/Users/satwikgattu/Documents/assessments/basha_updated/models/tflite/model_float16.tflite",
+    "anomaly_probability": 1.0,
+    "threshold": 0.7999999999999999,
+    "predicted_label": 1,
+    "inference_time_ms": 0.008116790559142828
+  },
+  {
+    "row": 4,
+    "model": "/Users/satwikgattu/Documents/assessments/basha_updated/models/tflite/model_float16.tflite",
+    "anomaly_probability": 1.0,
+    "threshold": 0.7999999999999999,
+    "predicted_label": 1,
+    "inference_time_ms": 0.008116790559142828
+  }
+]

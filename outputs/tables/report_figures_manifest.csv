@@ -1,0 +1,10 @@
+figure,file,caption
+Figure 1,D:\Final Dessertation file\Final_File\outputs\figures\report_01_raw_source_counts.png,Raw row counts for every Provision PT-737E source file used to build the experiment dataset.
+Figure 2,D:\Final Dessertation file\Final_File\outputs\figures\report_02_sampled_class_distribution.png,Class balance after deterministic development sampling.
+Figure 3,D:\Final Dessertation file\Final_File\outputs\figures\report_03_split_distribution.png,"Training, validation and test split composition after ordered per-source-file splitting."
+Figure 4,D:\Final Dessertation file\Final_File\outputs\figures\report_04_top_feature_distributions.png,"Distributions of the three highest-ranked features, showing why the known-attack task is highly separable."
+Figure 5,D:\Final Dessertation file\Final_File\outputs\figures\report_05_correlation_heatmap.png,Correlation structure among the 20 highest-variance features in the sampled dataset.
+Figure 6,D:\Final Dessertation file\Final_File\outputs\figures\report_06_pca_projection.png,PCA projection for visual exploration only; it is not used as performance evidence.
+Figure 7,D:\Final Dessertation file\Final_File\outputs\figures\report_07_training_curves.png,Training curves for the compact neural models.
+Figure 8,D:\Final Dessertation file\Final_File\outputs\figures\report_08_known_attack_model_comparison.png,Known-attack model comparison using the standard ordered split.
+Figure 9,D:\Final Dessertation file\Final_File\outputs\figures\report_09_realism_and_tflite_tradeoff.png,Strict generalisation results beside the final TFLite compression trade-off.
