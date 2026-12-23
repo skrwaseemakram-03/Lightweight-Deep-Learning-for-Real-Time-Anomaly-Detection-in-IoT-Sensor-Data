@@ -1,0 +1,9 @@
+inherit: configs/base.yaml
+model:
+  name: gru
+  units: 16
+  sequence_length: 10
+  batch_size: 256
+  epochs: 30
+  learning_rate: 0.001
+  patience: 5

@@ -1,0 +1,10 @@
+inherit: configs/base.yaml
+model:
+  name: cnn1d
+  filters: [16, 32]
+  kernel_size: 3
+  dropout: 0.2
+  batch_size: 512
+  epochs: 40
+  learning_rate: 0.001
+  patience: 6

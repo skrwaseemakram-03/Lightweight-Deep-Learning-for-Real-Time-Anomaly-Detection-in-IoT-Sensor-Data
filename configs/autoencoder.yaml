@@ -1,0 +1,10 @@
+inherit: configs/base.yaml
+model:
+  name: autoencoder
+  encoder_units: [64, 16]
+  decoder_units: [64]
+  batch_size: 512
+  epochs: 40
+  learning_rate: 0.001
+  patience: 6
+  threshold_rule: max_f1
